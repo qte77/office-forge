@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - `make setup`: the entry point the polyforge host runs on every attach. It runs `generate_tasks`
   only; opening the workspace (`start_workspace`) stays manual (`make setup_all`)
-- `.github/dependabot.yml`: weekly Dependabot version updates for GitHub Actions (one grouped PR)
+- `.github/dependabot.yml`: monthly Dependabot version updates for GitHub Actions (one grouped PR)
   with a 7-day cooldown. The `qte77/.github` `lint-md-links.yml` pin is listed in `cooldown.exclude`
   so a new qte77/.github Release does not hold that bump back
 - Claude Code `.claude/settings.json` with `env` only: `BASH_MAX_OUTPUT_LENGTH`
